@@ -1,4 +1,14 @@
+![status: inactive](https://img.shields.io/badge/status-inactive-red.svg)
+
 # Google Cloud Platform Kotlin Samples
+
+> [!WARNING]
+> This repository is archived and is no longer actively developed or maintained. It is provided as-is and contains patterns that are no longer recommended for production use.
+>
+> For current Kotlin samples on Google Cloud, see:
+>
+> - [GoogleCloudSamples/client-library-samples](https://github.com/GoogleCloudSamples/client-library-samples) for Google Cloud client library samples (Firestore, Vision, Pub/Sub, and Cloud Storage).
+> - [GoogleCloudPlatform/java-docs-samples](https://github.com/GoogleCloudPlatform/java-docs-samples) for Cloud Run and Cloud Functions Kotlin samples.
 
 This repository holds samples written in Kotlin that demonstrate the Google
 Cloud Platform.
